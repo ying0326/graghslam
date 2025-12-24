@@ -1,4 +1,10 @@
-venv/
+# data and outputs
+data/
+*.log
+
+# python cache
 __pycache__/
-.idea/
 *.pyc
+
+# misc
+.DS_Store
