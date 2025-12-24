@@ -1,0 +1,46 @@
+
+[INFO] Start Training trials
+=== data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition01 ===
+[OK] IMU_50Hz saved -> /home/kenny/projects/graphslam/data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition01/proc/IMU_50Hz.csv
+[OK] rows=11521 cols=18
+[OK] WIFI merged -> /home/kenny/projects/graphslam/data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition01/proc/WIFI_merged.csv
+[OK] WIFI columns -> /home/kenny/projects/graphslam/data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition01/proc/WIFI_column_names.csv
+[OK] BLE4 merged -> /home/kenny/projects/graphslam/data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition01/proc/BLE4_merged.csv
+[OK] BLE4 columns -> /home/kenny/projects/graphslam/data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition01/proc/BLE4_column_names.csv
+[OK] IMU_calibrated -> /home/kenny/projects/graphslam/data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition01/proc/IMU_calibrated.csv
+[OK] gyro_bias=(-0.159674,-0.141489,-0.082332) rows=11521
+[OK] done: IPIN2023_T3_TrainingTrial01_repetition01
+=== data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition02 ===
+Traceback (most recent call last):
+  File "/home/kenny/projects/graphslam/scripts/imu.py", line 104, in <module>
+    main()
+  File "/home/kenny/projects/graphslam/scripts/imu.py", line 62, in main
+    acce = pd.read_csv(csv_dir / "ACCE.csv")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kenny/projects/graphslam/venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kenny/projects/graphslam/venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kenny/projects/graphslam/venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kenny/projects/graphslam/venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/home/kenny/projects/graphslam/venv/lib/python3.12/site-packages/pandas/io/common.py", line 873, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/kenny/projects/graphslam/data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition02/csv/ACCE.csv'
+[SKIP] WIFI.csv not found: /home/kenny/projects/graphslam/data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition02/csv/WIFI.csv
+[SKIP] BLE4.csv not found: /home/kenny/projects/graphslam/data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition02/csv/BLE4.csv
+Traceback (most recent call last):
+  File "/home/kenny/projects/graphslam/scripts/imu_processing_pipeline.py", line 45, in <module>
+    main()
+  File "/home/kenny/projects/graphslam/scripts/imu_processing_pipeline.py", line 20, in main
+    raise FileNotFoundError(f"Missing {imu_path} (run Step2 first)")
+FileNotFoundError: Missing /home/kenny/projects/graphslam/data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition02/proc/IMU_50Hz.csv (run Step2 first)
+[MISSING] data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition02/proc/IMU_50Hz.csv
+[FAIL] data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition02
+[STOP] Failed. See log: batch_step2_4_20251224_181652.log

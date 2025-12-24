@@ -1,0 +1,173 @@
+[SKIP] exists: data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition01/csv/POSI.csv
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition02/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition03/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial01_repetition04/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial02_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial02_repetition01/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial02_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial02_repetition02/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial02_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial02_repetition03/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial02_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial02_repetition04/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial03_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial03_repetition01/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial03_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial03_repetition02/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial03_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial03_repetition03/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial03_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial03_repetition04/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial04_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial04_repetition01/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial04_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial04_repetition02/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial04_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial04_repetition03/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial04_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial04_repetition04/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial05_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial05_repetition01/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial05_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial05_repetition02/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial05_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial05_repetition03/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial05_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial05_repetition04/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial21_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial21_repetition01/csv/POSI.csv
+[OK] rows=10 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial21_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial21_repetition02/csv/POSI.csv
+[OK] rows=10 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial21_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial21_repetition03/csv/POSI.csv
+[OK] rows=10 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial21_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial21_repetition04/csv/POSI.csv
+[OK] rows=10 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial22_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial22_repetition01/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial22_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial22_repetition02/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial22_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial22_repetition03/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial22_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial22_repetition04/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial23_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial23_repetition01/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial23_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial23_repetition02/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial23_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial23_repetition03/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial23_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial23_repetition04/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial24_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial24_repetition01/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial24_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial24_repetition02/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial24_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial24_repetition03/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial24_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial24_repetition04/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial25_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial25_repetition01/csv/POSI.csv
+[OK] rows=26 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial25_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial25_repetition02/csv/POSI.csv
+[OK] rows=26 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial25_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial25_repetition03/csv/POSI.csv
+[OK] rows=26 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial25_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial25_repetition04/csv/POSI.csv
+[OK] rows=26 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial26_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial26_repetition01/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial26_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial26_repetition02/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial26_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial26_repetition03/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial26_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial26_repetition04/csv/POSI.csv
+[OK] rows=14 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial27_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial27_repetition01/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial27_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial27_repetition02/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial27_repetition03 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial27_repetition03/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial27_repetition04 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial27_repetition04/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial51_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial51_repetition01/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial51_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial51_repetition02/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial52_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial52_repetition01/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial52_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial52_repetition02/csv/POSI.csv
+[OK] rows=12 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial53_repetition01 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial53_repetition01/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial53_repetition02 ===
+[OK] POSI -> data/TrainingTrials/Trials/IPIN2023_T3_TrainingTrial53_repetition02/csv/POSI.csv
+[OK] rows=16 cols=6
+=== POSI data/TestingTrials/Trials/IPIN2023_T3_TestingTrial01 ===
+[OK] POSI -> data/TestingTrials/Trials/IPIN2023_T3_TestingTrial01/csv/POSI.csv
+[OK] rows=28 cols=6
+=== POSI data/TestingTrials/Trials/IPIN2023_T3_TestingTrial02 ===
+[OK] POSI -> data/TestingTrials/Trials/IPIN2023_T3_TestingTrial02/csv/POSI.csv
+[OK] rows=28 cols=6
+=== POSI data/TestingTrials/Trials/IPIN2023_T3_TestingTrial03 ===
+[OK] POSI -> data/TestingTrials/Trials/IPIN2023_T3_TestingTrial03/csv/POSI.csv
+[OK] rows=28 cols=6
+=== POSI data/TestingTrials/Trials/IPIN2023_T3_TestingTrial04 ===
+[OK] POSI -> data/TestingTrials/Trials/IPIN2023_T3_TestingTrial04/csv/POSI.csv
+[OK] rows=28 cols=6
+[DONE] POSI extraction finished.
